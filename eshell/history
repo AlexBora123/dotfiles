@@ -1,0 +1,53 @@
+clear
+clear
+g++ main.cpp
+g++ baruri.cpp
+./a.out
+clear
+clear
+clear
+ls
+ls Dekstop
+clear
+ls
+cd .emacs.d
+ls 
+banner.png
+curl -o ~/.emacs.d/banner.png "https://media.licdn.com/dms/image/v2/C4E12AQGNPAhaHM-WIg/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1520133160004?e=2147483647&v=beta&t=Uz_7YW6Gmm1QHlZ-HqNcQSlgw2ytBIcnWhicN502aj4"
+ls 
+perl client.pl
+ls 
+cd .emacs.d
+ls
+curl -L https://pngimg.com/d/turtle_PNG3.png -o banner.png
+brew install imagemagick
+convert banner.png -resize 128x128 banner.png
+curl -L "https://i.pinimg.com/originals/46/48/c0/4648c0f4c29c3b76c0479492f3a3e13c.png" -o banner.png 
+curl -L "https://i.pinimg.com/originals/46/48/c0/4648c0f4c29c3b76c0479492f3a3e13c.png" -o temp_banner.png && \convert temp_banner.png -resize 400x150\> banner.png && \rm temp_banner.png
+ls 
+cd .emacs.d/
+ls 
+curl -L "https://i.pinimg.com/originals/46/48/c0/4648c0f4c29c3b76c0479492f3a3e13c.png" -o banner.png
+cd .emacs.d/
+ls
+curl -L "https://cdn-icons-png.freepik.com/512/8645/8645967.png" -o banner.png
+g++ main.cpp
+;s
+g++ main.cpp
+clear 
+clear 
+ls
+clear 
+clear 
+g++ main.cpp
+ls
+cd .Trash/cd .Trash/
+clear 
+g++ .\#main.cpp 
+clear
+g++ main.cpp 
+./a.out 
+clear 
+clear 
+g++ main.cpp
+clear 

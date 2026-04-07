@@ -1,0 +1,50 @@
+;;; -*- coding: utf-8 -*-
+
+;; ----- ido-last-directory-list -----
+(
+ ("/Users/boraioanalexandru/Downloads/Echipe/" . "1 - Universitate/")
+ ("/Users/boraioanalexandru/Downloads/" . "Echipe/")
+ ("/Users/boraioanalexandru/.emacs.d/" . "auto-save-list/")
+ ("/Users/boraioanalexandru/" . "Downloads/")
+ ("/Users/boraioanalexandru/Desktop/" . "perl/")
+)
+
+;; ----- ido-work-directory-list -----
+(
+ "/Users/boraioanalexandru/"
+ "/Users/boraioanalexandru/Desktop/perl/"
+ "/Users/boraioanalexandru/Downloads/Echipe/1 - Universitate/"
+)
+
+;; ----- ido-work-file-list -----
+(
+ ".emacs"
+ "client.pl"
+ "s1.cpp"
+)
+
+;; ----- ido-dir-file-cache -----
+(
+ ("/Users/boraioanalexandru/Desktop/perl/" (26676 28986 179621 32000) "#client.pl#" ".#client.pl" "client.pl" "server.pl" "../" "./")
+
+ ("/Users/boraioanalexandru/" (26676 28954 220329 793000) ".zsh_sessions/" ".bash_history" ".gitconfig" "#main.cpp#" "Downloads/" ".vscode/" "Documents/" ".Trash/" ".emacs~" ".emacs" "Movies/" "Public/" ".emacs.d/" "Library/" "Desktop/" ".zsh_history" ".zprofile" "Pictures/" ".arduinoIDE/" ".CFUserTextEncoding" ".DS_Store" "g++" "Music/" "../" "./")
+
+ ("/bin/" (26311 58978 0 0) "[" "rm" "chmod" "zsh" "sync" "cp" "ls" "ln" "mv" "rmdir" "dash" "hostname" "ksh" "mkdir" "dd" "tcsh" "link" "ps" "sh" "kill" "bash" "pax" "expr" "ed" "realpath" "date" "stty" "sleep" "unlink" "wait4path" "csh" "test" "pwd" "df" "launchctl" "echo" "cat" "../" "./")
+
+ ("/Users/boraioanalexandru/Downloads/Echipe/1 - Universitate/" (26550 8284 0 0) "s1.cpp" "s2.cpp" "../" "./")
+
+ ("/Users/boraioanalexandru/Downloads/Echipe/" (26551 9665 0 0) "4 - Faleza/" "2 - Vedere/" "descrieri ale solutiilor.docx" "Enunturi/" "3 - Aproapeperm/" "1 - Universitate/" ".DS_Store" "../" "./")
+
+ ("/Users/boraioanalexandru/Downloads/" (26665 41042 905738 268000) "MELSAT-8v1.doc" "Echipe/" "SENIORI/" "scribd.pdfdownloaders.com_manual-matematica-clasa-a-x-a-tc-cd.pdf" "Fantasy-Turtle-Cool-High-Definition-Wallpaper-111993.jpg" "wallpapersden.com_daft-punk-style-music_2793x1200.jpg" "Premii Echipe.pdf" "Premii Liceu.pdf" "WhatsApp Image 2025-03-27 at 21.10.39.jpeg" ".localized" "subiecte_echipe.zip" ".DS_Store" "../" "./")
+
+ ("/Users/boraioanalexandru/.emacs.d/auto-save-list/" (26676 26413 938884 674000) "../" "./")
+
+ ("/Users/boraioanalexandru/.emacs.d/" (26676 26413 936775 126000) "elpa/" "auto-save-list/" "ido.last~" "ido.last" "../" "./")
+
+ ("/Users/" (26419 32354 180750 367000) "boraioanalexandru/" "Shared/" ".localized" "../" "./")
+
+ ("/Users/boraioanalexandru/Desktop/" (26641 11370 341314 507000) "Veggy/" "Tema/" "Captură de ecran din 2025-02-24 la 18.46.37.png" "pescarusiModificat.key" "Probleme olimpiada clasa X/" "InfoOltenia/" "perl/" ".localized" ".DS_Store" "../" "./")
+)
+
+;; ----- ido-unc-hosts-cache -----
+t
